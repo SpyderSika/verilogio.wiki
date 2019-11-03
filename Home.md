@@ -1,30 +1,6 @@
 Welcome to the verilogio wiki!
 
+In the future, I want to implement following function
 
-example:
-
-if input this .v file:
-```c
-module test(
-input clk;
-input reset_b;
-
-input a;
-input [3:0] b; // bbb
-
-output add;
-);
-
-endmodule
-```
-
-result is:<p>
-```c
-//test
-//         ################
-//clk    ->#              #
-//reset_b->#              #
-//a      ->#              #
-//b[3:0] =>#              #
-//         #              #->add
-//         ################
+1. verilog code to PlantUML diagram output.
+2. Obfuscated code generator.
